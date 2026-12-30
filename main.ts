@@ -1,0 +1,1 @@
+s=''+require('fs').readFileSync(0);if(s)console.log('%s',s.replace(/(.)(.)/gu,'$2$1').replace(/\n+$/,''))
